@@ -1,0 +1,1026 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.main_div {
+    background-color: #f8b81f;
+}
+
+.next {
+    background-color: #f8b81f;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.logo {
+    margin: 30px !important;
+}
+
+.di {
+    background-color: #f8b81f;
+    overflow: hidden;
+}
+
+.next h2 {
+    color: #000;
+    margin-right: 50px !important;
+    margin-top: 25px !important;
+    margin-left: 20px !important;
+}
+
+.phone {
+    font-size: 25px;
+    padding-top: 35px;
+}
+
+.home {
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #2b2b2b;
+    border-radius: 10px;
+    margin-top: -15px;
+}
+
+.nav-link,
+.nav-link:hover {
+    color: #fff;
+}
+
+.nav-item {
+    color: #fff;
+    padding: 10px 50px;
+    border-left: 1px solid #000;
+    background-color: #2b2b2b;
+    font-size: 20px;
+}
+
+.navbar-brand {
+    padding: 0 17px;
+}
+
+.nav-item:hover {
+    color: #fff;
+    border: 1px solid #000;
+    background-color: #000;
+    transition: ease 0.3s;
+}
+
+.text {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.wrape_slider {
+    /* position: relative; */
+    height: 50vh;
+    border: 1px solid #000;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+}
+
+div#carouselExampleFade {
+    margin-top: 19px;
+}
+
+.carousel-inner {
+    border-radius: 10px;
+}
+
+.carousel-control-next-icon {
+    background-image: url(../images/prev.png);
+    background-size: cover;
+    background-position: left;
+    background-repeat: no-repeat;
+}
+
+.carousel-control-prev-icon {
+    background-image: url(../images/next.png);
+    background-size: cover;
+    background-position: left;
+    background-repeat: no-repeat;
+}
+
+.carousel-control-next,
+.carousel-control-prev {
+    position: absolute;
+    top: 15%;
+    bottom: 100%;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 4%;
+    padding: 0;
+    color: #fff;
+    text-align: center;
+    background: 0 0;
+    border: 0;
+    opacity: 1;
+    transition: opacity .15s ease;
+}
+
+.carousel-control-next-icon {
+    width: 4rem;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    height: 4rem;
+}
+
+.carousel-control-prev-icon {
+    display: inline-block;
+    width: 4rem;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    height: 4rem;
+}
+
+.carousel-inner {
+    position: relative;
+}
+
+.left_content {
+    position: absolute;
+    z-index: 1;
+    width: 40%;
+    height: 100%;
+}
+
+.layer1 {
+    height: 100%;
+}
+
+.layer2 {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+}
+
+.main_box {
+    border: 1px solid transparent;
+    width: 350px;
+    background-color: #f8b81f;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.main_box h3 {
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    padding: 10px 0;
+    word-spacing: 0.5px;
+}
+
+.box {
+    border: 1px solid transparent;
+    background-color: #000;
+    text-align: left;
+    border-radius: 10px;
+}
+
+.box h4 {
+    color: #fff;
+    font-size: 15px;
+    margin-top: 20px;
+    margin-left: 25px;
+}
+
+.box h5 {
+    color: #ccc;
+    font-size: 13px;
+    margin-top: 0px;
+    margin-left: 25px;
+    letter-spacing: 1px;
+    word-spacing: 0.5px;
+}
+
+.button_1 {
+    margin-top: 20px;
+    margin-left: 68px;
+    background-color: #ccc;
+    border: 1px solid transparent;
+    width: 200px;
+    height: 50px;
+    color: #2b2b2b;
+    font-weight: 600;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.button_1:hover {
+    background-color: #dbdbdb;
+    color: #2b2b2b;
+}
+
+.page {
+    border: 1px solid transparent;
+    margin-top: 20px;
+}
+
+.page h1 {
+    color: #f8b81f;
+    font-size: 50px;
+    margin-left: 0px;
+}
+
+.page h3 {
+    color: #000;
+    font-size: 15px;
+    margin-left: 0px;
+    margin-bottom: 20px;
+}
+
+.page h5 {
+    color: #787a78;
+    font-size: 15px;
+    margin-left: 0px;
+    letter-spacing: 0.5px;
+    word-spacing: 2px;
+    font-weight: 400;
+}
+
+.page {
+    padding: 1% 10%;
+}
+
+.page h5 a {
+    color: #000;
+}
+
+.page h5 a:hover {
+    text-decoration: none;
+}
+
+.fasi {
+    border: 1px solid transparent;
+}
+
+.page2 h1 {
+    color: #000;
+    font-size: 40px;
+    font-weight: 400;
+    margin-left: 20px;
+}
+
+.page2 {
+    border: 1px solid transparent;
+    margin-top: 20px;
+}
+
+.logo2 img {
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+.pages3 h3 {
+    font-size: 15px;
+    margin-left: 20px;
+    letter-spacing: 0.5px;
+    word-spacing: 2px;
+    margin-top: 5px;
+    color: #000;
+    font-weight: 500;
+}
+
+.pages3 h5 {
+    color: #787a78;
+    font-size: 15px;
+    margin-left: 20px;
+    letter-spacing: 0.5px;
+    margin-top: 0;
+    word-spacing: 2px;
+    font-weight: 400;
+}
+
+.bar {
+    color: #fff;
+    font-size: 20px;
+}
+
+.botton:hover,
+.botton,
+.botton:focus {
+    box-shadow: none;
+}
+
+.botton span {
+    color: #fff !important;
+}
+
+.logo1 {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.page2 {
+    margin-left: 20px;
+}
+
+.last {
+    border: 1px solid #000;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #2b2b2b;
+    margin-top: 30px;
+}
+
+.last h5 {
+    color: #fff;
+    padding: 10px 5px;
+    margin-top: 25px;
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    word-spacing: 2px;
+}
+
+.last h5 a {
+    color: #f8b81f;
+}
+
+.last h5 a:hover {
+    text-decoration: none;
+}
+
+@media (min-width :0px) and (max-width:667px) {
+    .next {
+        display: none;
+    }
+    .main_div {
+        display: none;
+    }
+}
+
+@media (min-width:430px) and (max-width:932px) {
+    .wrape_slider {
+        /* position: relative; */
+        height: 50vh;
+        border: 1px solid #000;
+    }
+    nav {
+        margin-top: 0px;
+    }
+    .carousel-item img {
+        width: 100%;
+        height: 20vh;
+        object-fit: cover;
+    }
+    div#carouselExampleFade {
+        margin-top: 19px;
+    }
+    .carousel-inner {
+        border-radius: 10px;
+    }
+    .carousel-control-next-icon {
+        background-image: url(../images/prev.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-prev-icon {
+        background-image: url(../images/next.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-next,
+    .carousel-control-prev {
+        position: absolute;
+        top: 30%;
+        bottom: 100%;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 10%;
+        padding: 0;
+        color: #fff;
+        text-align: center;
+        background: 0 0;
+        border: 0;
+        opacity: 1;
+        transition: opacity .15s ease;
+    }
+    .carousel-control-next-icon {
+        width: 4rem;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+        height: 3rem;
+    }
+    .carousel-control-prev-icon {
+        display: inline-block;
+        width: 4rem;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+        height: 3rem;
+    }
+    .carousel-inner {
+        position: relative;
+    }
+    .left_content {
+        position: absolute;
+        z-index: 1;
+        width: 40%;
+        height: 100%;
+    }
+    .layer1 {
+        height: 100%;
+    }
+    .layer2 {
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+    }
+}
+
+@media (min-width:375px) and (max-width:667px) {
+    .wrape_slider {
+        /* position: relative; */
+        height: 50vh;
+        border: 1px solid #000;
+    }
+    .carousel-item img {
+        width: 100%;
+        height: 30vh;
+        object-fit: cover;
+    }
+    nav {
+        margin-top: 0px;
+    }
+    div#carouselExampleFade {
+        margin-top: 19px;
+    }
+    .carousel-inner {
+        border-radius: 10px;
+    }
+    .carousel-control-next-icon {
+        background-image: url(../images/prev.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-prev-icon {
+        background-image: url(../images/next.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-next,
+    .carousel-control-prev {
+        position: absolute;
+        top: 30%;
+        bottom: 100%;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 10%;
+        padding: 0;
+        color: #fff;
+        text-align: center;
+        background: 0 0;
+        border: 0;
+        opacity: 1;
+        transition: opacity .15s ease;
+    }
+    .carousel-control-next-icon {
+        width: 4rem;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+        height: 3rem;
+    }
+    .carousel-control-prev-icon {
+        display: inline-block;
+        width: 4rem;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+        height: 3rem;
+    }
+    .carousel-inner {
+        position: relative;
+    }
+    .left_content {
+        position: absolute;
+        z-index: 1;
+        width: 40%;
+        height: 100%;
+    }
+    .layer1 {
+        height: 100%;
+    }
+    .layer2 {
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+    }
+}
+
+@media (min-width:360px) and (max-width:740px) {
+    .wrape_slider {
+        /* position: relative; */
+        height: 50vh;
+        border: 1px solid #000;
+    }
+    nav {
+        margin-top: 0px;
+    }
+    .carousel-item img {
+        width: 100%;
+        height: 25vh;
+        object-fit: cover;
+    }
+    div#carouselExampleFade {
+        margin-top: 19px;
+    }
+    .carousel-inner {
+        border-radius: 10px;
+    }
+    .carousel-control-next-icon {
+        background-image: url(../images/prev.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-prev-icon {
+        background-image: url(../images/next.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-next,
+    .carousel-control-prev {
+        position: absolute;
+        top: 30%;
+        bottom: 100%;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 10%;
+        padding: 0;
+        color: #fff;
+        text-align: center;
+        background: 0 0;
+        border: 0;
+        opacity: 1;
+        transition: opacity .15s ease;
+    }
+    .carousel-control-next-icon {
+        width: 4rem;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+        height: 3rem;
+    }
+    .carousel-control-prev-icon {
+        display: inline-block;
+        width: 4rem;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+        height: 3rem;
+    }
+    .carousel-inner {
+        position: relative;
+    }
+    .left_content {
+        position: absolute;
+        z-index: 1;
+        width: 40%;
+        height: 100%;
+    }
+    .layer1 {
+        height: 100%;
+    }
+    .layer2 {
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+    }
+}
+
+@media (min-width:768px) and (max-width:992px) {
+    .wrape_slider {
+        /* position: relative; */
+        height: 50vh;
+        border: 1px solid #000;
+    }
+    .carousel-item img {
+        width: 100%;
+        height: 40vh;
+        object-fit: cover;
+    }
+    nav {
+        margin-top: 0px;
+    }
+    div#carouselExampleFade {
+        margin-top: 19px;
+    }
+    .carousel-inner {
+        border-radius: 10px;
+    }
+    .carousel-control-next-icon {
+        background-image: url(../images/prev.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-prev-icon {
+        background-image: url(../images/next.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-next,
+    .carousel-control-prev {
+        position: absolute;
+        top: 15%;
+        bottom: 100%;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 8%;
+        padding: 0;
+        color: #fff;
+        text-align: center;
+        background: 0 0;
+        border: 0;
+        opacity: 1;
+        transition: opacity .15s ease;
+    }
+    .carousel-control-next-icon {
+        width: 4rem;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+        height: 4rem;
+    }
+    .carousel-control-prev-icon {
+        display: inline-block;
+        width: 4rem;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+        height: 4rem;
+    }
+    .carousel-inner {
+        position: relative;
+    }
+    .left_content {
+        position: absolute;
+        z-index: 1;
+        width: 40%;
+        height: 100%;
+    }
+    .layer1 {
+        height: 100%;
+    }
+    .layer2 {
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+    }
+}
+
+@media (min-width:1024px) and (max-width:1366px) {
+    .wrape_slider {
+        /* position: relative; */
+        height: 50vh;
+        border: 1px solid #000;
+    }
+    .carousel-item img {
+        width: 100%;
+        object-fit: cover;
+    }
+    div#carouselExampleFade {
+        margin-top: 19px;
+    }
+    .carousel-inner {
+        border-radius: 10px;
+    }
+    .carousel-control-next-icon {
+        background-image: url(../images/prev.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-prev-icon {
+        background-image: url(../images/next.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-next,
+    .carousel-control-prev {
+        position: absolute;
+        top: 20%;
+        bottom: 100%;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 5%;
+        padding: 0;
+        color: #fff;
+        text-align: center;
+        background: 0 0;
+        border: 0;
+        opacity: 1;
+        transition: opacity .15s ease;
+    }
+    .carousel-control-next-icon {
+        width: 4rem;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+        height: 4rem;
+    }
+    .carousel-control-prev-icon {
+        display: inline-block;
+        width: 4rem;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+        height: 4rem;
+    }
+    .carousel-inner {
+        position: relative;
+    }
+    .left_content {
+        position: absolute;
+        z-index: 1;
+        width: 40%;
+        height: 100%;
+    }
+    .layer1 {
+        height: 100%;
+    }
+    .layer2 {
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+    }
+}
+
+@media (min-width:540px) and (max-width:720px) {
+    .wrape_slider {
+        /* position: relative; */
+        height: 50vh;
+        border: 1px solid #000;
+    }
+    .carousel-item img {
+        width: 100%;
+        height: 30vh;
+        object-fit: cover;
+    }
+    nav {
+        margin-top: 0px;
+    }
+    div#carouselExampleFade {
+        margin-top: 19px;
+    }
+    .carousel-inner {
+        border-radius: 10px;
+    }
+    .carousel-control-next-icon {
+        background-image: url(../images/prev.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-prev-icon {
+        background-image: url(../images/next.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-next,
+    .carousel-control-prev {
+        position: absolute;
+        top: 30%;
+        bottom: 100%;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 10%;
+        padding: 0;
+        color: #fff;
+        text-align: center;
+        background: 0 0;
+        border: 0;
+        opacity: 1;
+        transition: opacity .15s ease;
+    }
+    .carousel-control-next-icon {
+        width: 4rem;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+        height: 4rem;
+    }
+    .carousel-control-prev-icon {
+        display: inline-block;
+        width: 4rem;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+        height: 4rem;
+    }
+    .carousel-inner {
+        position: relative;
+    }
+    .left_content {
+        position: absolute;
+        z-index: 1;
+        width: 40%;
+        height: 100%;
+    }
+    .layer1 {
+        height: 100%;
+    }
+    .layer2 {
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+    }
+}
+
+@media (min-width:344px) and (max-width:882px) {
+    .wrape_slider {
+        /* position: relative; */
+        height: 50vh;
+        border: 1px solid #000;
+    }
+    .carousel-item img {
+        width: 100%;
+        height: 20vh;
+        object-fit: cover;
+    }
+    nav {
+        margin-top: 0px;
+    }
+    div#carouselExampleFade {
+        margin-top: 19px;
+    }
+    .carousel-inner {
+        border-radius: 10px;
+    }
+    .carousel-control-next-icon {
+        background-image: url(../images/prev.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-prev-icon {
+        background-image: url(../images/next.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-next,
+    .carousel-control-prev {
+        position: absolute;
+        top: 30%;
+        bottom: 100%;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 15%;
+        padding: 0;
+        color: #fff;
+        text-align: center;
+        background: 0 0;
+        border: 0;
+        opacity: 1;
+        transition: opacity .15s ease;
+    }
+    .carousel-control-next-icon {
+        width: 4rem;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+        height: 3rem;
+    }
+    .carousel-control-prev-icon {
+        display: inline-block;
+        width: 4rem;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+        height: 3rem;
+    }
+    .carousel-inner {
+        position: relative;
+    }
+    .left_content {
+        position: absolute;
+        z-index: 1;
+        width: 40%;
+        height: 100%;
+    }
+    .layer1 {
+        height: 100%;
+    }
+    .layer2 {
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+    }
+}
+
+@media (min-width:768px) and (max-width:1024px) {
+    .wrape_slider {
+        /* position: relative; */
+        height: 50vh;
+        border: 1px solid #000;
+    }
+    .carousel-item img {
+        width: 100%;
+        height: 20vh;
+        object-fit: cover;
+    }
+    nav {
+        margin-top: 0px;
+    }
+    div#carouselExampleFade {
+        margin-top: 19px;
+    }
+    .carousel-inner {
+        border-radius: 10px;
+    }
+    .carousel-control-next-icon {
+        background-image: url(../images/prev.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-prev-icon {
+        background-image: url(../images/next.png);
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+    .carousel-control-next,
+    .carousel-control-prev {
+        position: absolute;
+        top: 30%;
+        bottom: 100%;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 8%;
+        padding: 0;
+        color: #fff;
+        text-align: center;
+        background: 0 0;
+        border: 0;
+        opacity: 1;
+        transition: opacity .15s ease;
+    }
+    .carousel-control-next-icon {
+        width: 4rem;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+        height: 3rem;
+    }
+    .carousel-control-prev-icon {
+        display: inline-block;
+        width: 4rem;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+        height: 3rem;
+    }
+    .page2 {
+        margin-left: 0px;
+    }
+    .carousel-inner {
+        position: relative;
+    }
+    .left_content {
+        position: absolute;
+        z-index: 1;
+        width: 40%;
+        height: 100%;
+    }
+    .layer1 {
+        height: 100%;
+    }
+    .layer2 {
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 100%;
+    }
+}
